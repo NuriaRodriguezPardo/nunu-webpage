@@ -32,14 +32,14 @@
       "id": "inicio",
       "type": "hero",
       "visible": true,
-      "nav": "Inicio",
-      "icon": "home",
-      "name": "Tu Nombre",
-      "handle": "@tu_usuario",
+      "nav": "Nunu",
+      "icon": "coffee",
+      "name": "Nunu",
+      "handle": "@nuria.r.p",
       "avatar": "",
-      "description": "Escribe aquí una pequeña descripción sobre ti: qué te mueve, qué te gusta, qué te hace perder la noción del tiempo.",
-      "quote": "No todos los que vagan están perdidos.",
-      "quoteAuthor": "J. R. R. Tolkien"
+      "description": "",
+      "quote": "",
+      "quoteAuthor": ""
     },
     {
       "id": "redes",
