@@ -1,6 +1,422 @@
 {
-  "currentlyReading": [],
-  "read": [],
+  "currentlyReading": [
+    {
+      "title": "A Court of Wings and Ruin (A Court of Thorns and Roses, #3)",
+      "author": "Sarah J. Maas",
+      "isbn": "9781635575606",
+      "rating": 0,
+      "goodreadsId": "50659472",
+      "url": "https://www.goodreads.com/book/show/50659472",
+      "progress": null
+    }
+  ],
+  "read": [
+    {
+      "title": "A Court of Mist and Fury (A Court of Thorns and Roses, #2)",
+      "author": "Sarah J. Maas",
+      "isbn": "9781635575583",
+      "rating": 5,
+      "goodreadsId": "50659468",
+      "url": "https://www.goodreads.com/book/show/50659468",
+      "dateRead": "2026-12-05"
+    },
+    {
+      "title": "A Court of Thorns and Roses (A Court of Thorns and Roses, #1)",
+      "author": "Sarah J. Maas",
+      "isbn": "9781635575569",
+      "rating": 4.75,
+      "goodreadsId": "50659467",
+      "url": "https://www.goodreads.com/book/show/50659467",
+      "dateRead": "2026-10-26"
+    },
+    {
+      "title": "Alas de estrella",
+      "author": "Allison Saft",
+      "isbn": "9791387526320",
+      "rating": 5,
+      "goodreadsId": "230141278",
+      "url": "https://www.goodreads.com/book/show/230141278",
+      "dateRead": "2026-09-27"
+    },
+    {
+      "title": "¿Y a ti qué te importa? (¿Y a ti...?, #1)",
+      "author": "Megan Maxwell",
+      "isbn": "9788492929580",
+      "rating": 3,
+      "goodreadsId": "13511314",
+      "url": "https://www.goodreads.com/book/show/13511314",
+      "dateRead": "2026-09-09"
+    },
+    {
+      "title": "El ocaso de la reina",
+      "author": "Beatriz Esteban",
+      "isbn": "",
+      "rating": 4,
+      "goodreadsId": "123850722",
+      "url": "https://www.goodreads.com/book/show/123850722",
+      "dateRead": "2026-08-13"
+    },
+    {
+      "title": "La última vez que pienso en ti",
+      "author": "Blue Jeans",
+      "isbn": "9788408300915",
+      "rating": 4,
+      "goodreadsId": "224739189",
+      "url": "https://www.goodreads.com/book/show/224739189",
+      "dateRead": "2026-07-17"
+    },
+    {
+      "title": "Trenza del mar esmeralda",
+      "author": "Brandon Sanderson",
+      "isbn": "9788418037818",
+      "rating": 5,
+      "goodreadsId": "75509306",
+      "url": "https://www.goodreads.com/book/show/75509306",
+      "dateRead": "2026-03-30"
+    },
+    {
+      "title": "La química del amor / Pd. ( Edición especial)",
+      "author": "Ali Hazelwood",
+      "isbn": "9786075747446",
+      "rating": 5,
+      "goodreadsId": "233537616",
+      "url": "https://www.goodreads.com/book/show/233537616",
+      "dateRead": "2026-02-16"
+    },
+    {
+      "title": "It Ends with Us (It Ends with Us, #1)",
+      "author": "Colleen Hoover",
+      "isbn": "",
+      "rating": 4,
+      "goodreadsId": "62627512",
+      "url": "https://www.goodreads.com/book/show/62627512",
+      "dateRead": "2026-01-14"
+    },
+    {
+      "title": "Caída libre",
+      "author": "Ali Hazelwood",
+      "isbn": "9788419822543",
+      "rating": 3,
+      "goodreadsId": "221713571",
+      "url": "https://www.goodreads.com/book/show/221713571",
+      "dateRead": "2025-10-10"
+    },
+    {
+      "title": "Alas de hierro (Empíreo, #2)",
+      "author": "Rebecca Yarros",
+      "isbn": "9786073909860",
+      "rating": 5,
+      "goodreadsId": "202498647",
+      "url": "https://www.goodreads.com/book/show/202498647",
+      "dateRead": "2025-08-22"
+    },
+    {
+      "title": "Alas de sangre (Empíreo, #1)",
+      "author": "Rebecca Yarros",
+      "isbn": "9786073901802",
+      "rating": 5,
+      "goodreadsId": "187622892",
+      "url": "https://www.goodreads.com/book/show/187622892",
+      "dateRead": "2025-07-17"
+    },
+    {
+      "title": "Rojo, blanco y sangre azul",
+      "author": "Casey McQuiston",
+      "isbn": "9788427218697",
+      "rating": 3,
+      "goodreadsId": "52950904",
+      "url": "https://www.goodreads.com/book/show/52950904",
+      "dateRead": "2025-07-01"
+    },
+    {
+      "title": "Cuando tú llegaste (Jugadores, #1)",
+      "author": "Lisa Kleypas",
+      "isbn": "9789875661264",
+      "rating": 4,
+      "goodreadsId": "693051",
+      "url": "https://www.goodreads.com/book/show/693051",
+      "dateRead": "2025-05-22"
+    },
+    {
+      "title": "Twisted Lies (Twisted, #4)",
+      "author": "Ana Huang",
+      "isbn": "9781728274898",
+      "rating": 4,
+      "goodreadsId": "62058385",
+      "url": "https://www.goodreads.com/book/show/62058385",
+      "dateRead": "2025-05-03"
+    },
+    {
+      "title": "Twisted Hate (Twisted, #3)",
+      "author": "Ana Huang",
+      "isbn": "9781728274881",
+      "rating": 2,
+      "goodreadsId": "62056935",
+      "url": "https://www.goodreads.com/book/show/62056935",
+      "dateRead": "2025-04-20"
+    },
+    {
+      "title": "Brave (Wicked Trilogy, #3)",
+      "author": "Jennifer L. Armentrout",
+      "isbn": "",
+      "rating": 3,
+      "goodreadsId": "23149316",
+      "url": "https://www.goodreads.com/book/show/23149316",
+      "dateRead": "2025-03-14"
+    },
+    {
+      "title": "De Lukov, Com Amor",
+      "author": "Mariana Zapata",
+      "isbn": "9786587150062",
+      "rating": 5,
+      "goodreadsId": "55335036",
+      "url": "https://www.goodreads.com/book/show/55335036",
+      "dateRead": "2025-02-12"
+    },
+    {
+      "title": "She Gets the Girl",
+      "author": "Rachael Lippincott",
+      "isbn": "9781534493797",
+      "rating": 5,
+      "goodreadsId": "58437812",
+      "url": "https://www.goodreads.com/book/show/58437812",
+      "dateRead": null
+    },
+    {
+      "title": "Merci, monsieur Dior",
+      "author": "Agnès Gabriel",
+      "isbn": "9788401026539",
+      "rating": 2,
+      "goodreadsId": "57936696",
+      "url": "https://www.goodreads.com/book/show/57936696",
+      "dateRead": null
+    },
+    {
+      "title": "Twisted Games (Twisted, #2)",
+      "author": "Ana Huang",
+      "isbn": "9781728274874",
+      "rating": 4,
+      "goodreadsId": "62056013",
+      "url": "https://www.goodreads.com/book/show/62056013",
+      "dateRead": null
+    },
+    {
+      "title": "Twisted Love (Twisted, #1)",
+      "author": "Ana Huang",
+      "isbn": "9781728274867",
+      "rating": 2,
+      "goodreadsId": "62057697",
+      "url": "https://www.goodreads.com/book/show/62057697",
+      "dateRead": null
+    },
+    {
+      "title": "Not in Love (Not in Love, #1)",
+      "author": "Ali Hazelwood",
+      "isbn": "9781408728918",
+      "rating": 3,
+      "goodreadsId": "198716261",
+      "url": "https://www.goodreads.com/book/show/198716261",
+      "dateRead": null
+    },
+    {
+      "title": "La hipótesis del amor",
+      "author": "Ali Hazelwood",
+      "isbn": "9788418945502",
+      "rating": 5,
+      "goodreadsId": "199509951",
+      "url": "https://www.goodreads.com/book/show/199509951",
+      "dateRead": null
+    },
+    {
+      "title": "Los mejores peores días de Bruno Ucelay",
+      "author": "Alex Maruny",
+      "isbn": "9788418128080",
+      "rating": 4,
+      "goodreadsId": "53250279",
+      "url": "https://www.goodreads.com/book/show/53250279",
+      "dateRead": null
+    },
+    {
+      "title": "Torn (Wicked Trilogy, #2)",
+      "author": "Jennifer L. Armentrout",
+      "isbn": "9780986447983",
+      "rating": 4,
+      "goodreadsId": "31038172",
+      "url": "https://www.goodreads.com/book/show/31038172",
+      "dateRead": null
+    },
+    {
+      "title": "Wicked (A Wicked Trilogy, #1)",
+      "author": "Jennifer L. Armentrout",
+      "isbn": "",
+      "rating": 4,
+      "goodreadsId": "22895264",
+      "url": "https://www.goodreads.com/book/show/22895264",
+      "dateRead": null
+    },
+    {
+      "title": "The Julian Chapter (Wonder, #1.5)",
+      "author": "R.J. Palacio",
+      "isbn": "9780553499087",
+      "rating": 2,
+      "goodreadsId": "20878809",
+      "url": "https://www.goodreads.com/book/show/20878809",
+      "dateRead": null
+    },
+    {
+      "title": "Wonder (Wonder, #1)",
+      "author": "R.J. Palacio",
+      "isbn": "9780375869020",
+      "rating": 5,
+      "goodreadsId": "11387515",
+      "url": "https://www.goodreads.com/book/show/11387515",
+      "dateRead": null
+    },
+    {
+      "title": "Antes de ella (After, #0)",
+      "author": "Anna Todd",
+      "isbn": "9788408147916",
+      "rating": 1,
+      "goodreadsId": "26761469",
+      "url": "https://www.goodreads.com/book/show/26761469",
+      "dateRead": null
+    },
+    {
+      "title": "A través de mi ventana (Hidalgos, #1)",
+      "author": "Ariana Godoy",
+      "isbn": "",
+      "rating": 2,
+      "goodreadsId": "33857549",
+      "url": "https://www.goodreads.com/book/show/33857549",
+      "dateRead": null
+    },
+    {
+      "title": "Fabricante de lágrimas",
+      "author": "Erin Doom",
+      "isbn": "9788419241528",
+      "rating": 2,
+      "goodreadsId": "63245494",
+      "url": "https://www.goodreads.com/book/show/63245494",
+      "dateRead": null
+    },
+    {
+      "title": "Una influencer muerta en París",
+      "author": "Blue Jeans",
+      "isbn": "9788408286219",
+      "rating": 3,
+      "goodreadsId": "206708160",
+      "url": "https://www.goodreads.com/book/show/206708160",
+      "dateRead": null
+    },
+    {
+      "title": "La última melodía de Chopin",
+      "author": "Blue Jeans",
+      "isbn": "9788408273578",
+      "rating": 3,
+      "goodreadsId": "123721227",
+      "url": "https://www.goodreads.com/book/show/123721227",
+      "dateRead": null
+    },
+    {
+      "title": "Los crímenes de Chopin",
+      "author": "Blue Jeans",
+      "isbn": "9788408257417",
+      "rating": 4,
+      "goodreadsId": "60553678",
+      "url": "https://www.goodreads.com/book/show/60553678",
+      "dateRead": null
+    },
+    {
+      "title": "El campamento",
+      "author": "Blue Jeans",
+      "isbn": "9788408240662",
+      "rating": 2,
+      "goodreadsId": "56674819",
+      "url": "https://www.goodreads.com/book/show/56674819",
+      "dateRead": null
+    },
+    {
+      "title": "La promesa de Julia (La chica invisible, #3)",
+      "author": "Blue Jeans",
+      "isbn": "9788408224754",
+      "rating": 5,
+      "goodreadsId": "50389950",
+      "url": "https://www.goodreads.com/book/show/50389950",
+      "dateRead": null
+    },
+    {
+      "title": "El puzle de cristal (La chica invisible, #2)",
+      "author": "Blue Jeans",
+      "isbn": "9788408205692",
+      "rating": 5,
+      "goodreadsId": "43814614",
+      "url": "https://www.goodreads.com/book/show/43814614",
+      "dateRead": null
+    },
+    {
+      "title": "La chica invisible (La chica invisible, #1)",
+      "author": "Blue Jeans",
+      "isbn": "9788408184782",
+      "rating": 5,
+      "goodreadsId": "38218682",
+      "url": "https://www.goodreads.com/book/show/38218682",
+      "dateRead": null
+    },
+    {
+      "title": "Algo tan sencillo como estar contigo (Algo tan sencillo, #3)",
+      "author": "Blue Jeans",
+      "isbn": "9788408169444",
+      "rating": 4,
+      "goodreadsId": "34038754",
+      "url": "https://www.goodreads.com/book/show/34038754",
+      "dateRead": null
+    },
+    {
+      "title": "Algo tan sencillo como darte un beso (Algo tan sencillo, #2)",
+      "author": "Blue Jeans",
+      "isbn": "9788408154907",
+      "rating": 4,
+      "goodreadsId": "29352284",
+      "url": "https://www.goodreads.com/book/show/29352284",
+      "dateRead": null
+    },
+    {
+      "title": "Algo tan sencillo como tuitear te quiero (Algo tan sencillo, #1)",
+      "author": "Blue Jeans",
+      "isbn": "9789504946472",
+      "rating": 4,
+      "goodreadsId": "25033992",
+      "url": "https://www.goodreads.com/book/show/25033992",
+      "dateRead": null
+    },
+    {
+      "title": "¿Puedo soñar contigo? (El club de los incomprendidos, #3)",
+      "author": "Blue Jeans",
+      "isbn": "9788408124696",
+      "rating": 4,
+      "goodreadsId": "19071270",
+      "url": "https://www.goodreads.com/book/show/19071270",
+      "dateRead": null
+    },
+    {
+      "title": "No sonrías, que me enamoro (El club de los incomprendidos, #2)",
+      "author": "Blue Jeans",
+      "isbn": "9788408035503",
+      "rating": 4,
+      "goodreadsId": "16636589",
+      "url": "https://www.goodreads.com/book/show/16636589",
+      "dateRead": null
+    },
+    {
+      "title": "¡Buenos días, princesa! (El club de los incomprendidos, #1)",
+      "author": "Blue Jeans",
+      "isbn": "9788408004097",
+      "rating": 4,
+      "goodreadsId": "13576494",
+      "url": "https://www.goodreads.com/book/show/13576494",
+      "dateRead": null
+    }
+  ],
   "sync": {
     "initialized": false,
     "lastRun": null
