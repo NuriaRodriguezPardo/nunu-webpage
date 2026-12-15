@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Modo edición ✦</title>
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="../assets/css/tokens.css">
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <link rel="stylesheet" href="../assets/css/admin.css">
+  <script type="module" src="../assets/js/admin/app.js"></script>
+</head>
+<body class="admin">
+  <div class="backdrop" aria-hidden="true"><span class="blob blob--1"></span><span class="blob blob--2"></span></div>
+
+  <header class="topbar glass">
+    <a class="topbar__brand" href="../" title="Volver a la web">✦ <span>Modo edición</span></a>
+    <span class="topbar__status" id="status" role="status">Cargando…</span>
+    <div class="topbar__actions">
+      <button class="b" id="preview-toggle" type="button">Vista previa</button>
+      <a class="b" href="../?preview=1" target="_blank" rel="noopener">Abrir borrador ↗</a>
+      <button class="b b--primary" id="publish-btn" type="button" disabled>Publicar</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <nav class="tabs glass" aria-label="Apartados del panel">
+      <button type="button" data-tab="secciones" aria-selected="true">Secciones</button>
+      <button type="button" data-tab="libros" aria-selected="false">Libros</button>
+      <button type="button" data-tab="apariencia" aria-selected="false">Apariencia</button>
+      <button type="button" data-tab="publicar" aria-selected="false">Publicación</button>
+    </nav>
+    <main class="panel glass" id="panel" tabindex="-1"><p class="muted">Cargando contenido…</p></main>
+    <aside class="preview glass" aria-label="Vista previa en vivo">
+      <iframe id="preview-frame" src="../?preview=1" title="Vista previa del borrador"></iframe>
+    </aside>
+  </div>
+</body>
+</html>

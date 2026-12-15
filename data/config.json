@@ -1,0 +1,114 @@
+{
+  "site": {
+    "title": "Tu Nombre · Rincón personal",
+    "description": "Lecturas, música y pequeñas cosas que me gustan.",
+    "url": "https://TU-USUARIO.github.io/",
+    "language": "es",
+    "ogImage": "assets/img/og-image.png"
+  },
+  "theme": {
+    "colors": {
+      "blush": "#F7B2B7",
+      "rose": "#F7717D",
+      "terracotta": "#BF655E",
+      "brown": "#86583E",
+      "ink": "#290E00",
+      "background": "#FFFBF8"
+    },
+    "glass": {
+      "blur": 18,
+      "opacity": 0.42
+    },
+    "fonts": "cormorant",
+    "sparkles": true,
+    "dragon": true
+  },
+  "admin": {
+    "repo": "TU-USUARIO/TU-USUARIO.github.io",
+    "branch": "main"
+  },
+  "sections": [
+    {
+      "id": "inicio",
+      "type": "hero",
+      "visible": true,
+      "nav": "Inicio",
+      "icon": "home",
+      "name": "Tu Nombre",
+      "handle": "@tu_usuario",
+      "avatar": "",
+      "description": "Escribe aquí una pequeña descripción sobre ti: qué te mueve, qué te gusta, qué te hace perder la noción del tiempo.",
+      "quote": "No todos los que vagan están perdidos.",
+      "quoteAuthor": "J. R. R. Tolkien"
+    },
+    {
+      "id": "redes",
+      "type": "links",
+      "visible": true,
+      "nav": "Redes",
+      "icon": "sparkle",
+      "title": "Dónde encontrarme",
+      "subtitle": "Mis rincones en internet",
+      "items": [
+        {
+          "platform": "linkedin",
+          "label": "LinkedIn",
+          "description": "Mi lado profesional",
+          "url": "https://www.linkedin.com/in/TU-USUARIO"
+        },
+        {
+          "platform": "github",
+          "label": "GitHub",
+          "description": "Proyectos y código",
+          "url": "https://github.com/TU-USUARIO"
+        }
+      ]
+    },
+    {
+      "id": "lectura",
+      "type": "reading",
+      "visible": true,
+      "nav": "Lectura",
+      "icon": "book",
+      "title": "La biblioteca del dragón",
+      "subtitle": "Lo que leo, lo que he leído y lo que me ha dejado huella",
+      "goodreadsUrl": "https://www.goodreads.com/user/show/TU-ID-DE-GOODREADS",
+      "goodreadsUserId": "",
+      "autoSync": false,
+      "ctaTitle": "Mi estantería en Goodreads",
+      "ctaText": "Algo se mueve detrás del cristal…"
+    },
+    {
+      "id": "musica",
+      "type": "music",
+      "visible": true,
+      "nav": "Música",
+      "icon": "music",
+      "title": "Banda sonora",
+      "subtitle": "Lo que suena en bucle",
+      "categories": [
+        {
+          "id": "sabrina",
+          "title": "Sabrina Carpenter",
+          "artist": "Sabrina Carpenter",
+          "description": "",
+          "tracks": []
+        },
+        {
+          "id": "funzo",
+          "title": "Funzo",
+          "artist": "Funzo",
+          "description": "",
+          "tracks": []
+        },
+        {
+          "id": "funzo-bbluod",
+          "title": "Funzo & BBLUOD",
+          "artist": "Funzo & BBLUOD",
+          "description": "",
+          "tracks": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+name: Publicar web
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "23 5 * * *"   # cada día (UTC): portadas de Spotify y sincronización de Goodreads
+  workflow_dispatch:         # botón "Run workflow" en la pestaña Actions
+
+permissions:
+  contents: write   # para guardar los libros sincronizados de Goodreads
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+
+      - name: Actualizar datos (Spotify + Goodreads)
+        run: node scripts/update-data.mjs
+        continue-on-error: true
+
+      - name: Guardar libros sincronizados
+        run: |
+          if [ -n "$(git status --porcelain data/books.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/books.json
+            git commit -m "📚 Sincronizar Goodreads"
+            git pull --rebase --autostash && git push || echo "No se pudo guardar (se reintentará mañana)"
+          fi
+
+      - name: Preparar la web
+        run: node scripts/build.mjs
+
+      - uses: actions/configure-pages@v6
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

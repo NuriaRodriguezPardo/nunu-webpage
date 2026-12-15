@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- META:START (scripts/build.mjs rellena estos valores desde data/config.json al publicar) -->
+  <title>Tu Nombre · Rincón personal</title>
+  <meta name="description" content="Lecturas, música y pequeñas cosas que me gustan.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tu Nombre · Rincón personal">
+  <meta property="og:description" content="Lecturas, música y pequeñas cosas que me gustan.">
+  <meta property="og:image" content="assets/img/og-image.png">
+  <meta property="og:url" content="">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="">
+  <!-- META:END -->
+  <meta name="theme-color" content="#FFFBF8">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/sections.css">
+  <script type="module" src="assets/js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- Fondo: manchas de color difuminadas (dan vida al cristal) -->
+  <div class="backdrop" aria-hidden="true">
+    <span class="blob blob--1"></span>
+    <span class="blob blob--2"></span>
+    <span class="blob blob--3"></span>
+    <div class="stars" id="stars"></div>
+  </div>
+
+  <nav class="dock glass" id="dock" aria-label="Secciones"></nav>
+
+  <main id="contenido" tabindex="-1">
+    <div class="loader" id="loader" role="status" aria-live="polite">
+      <span class="loader__gem" aria-hidden="true"></span>
+      <span class="sr-only">Cargando…</span>
+    </div>
+  </main>
+
+  <div class="player glass" id="player" hidden aria-live="polite">
+    <div class="player__head">
+      <span class="player__label">Sonando</span>
+      <button class="player__close icon-btn" type="button" aria-label="Cerrar reproductor">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="player__frame"><div id="spotify-embed"></div></div>
+  </div>
+
+  <footer class="footer">
+    <p class="footer__text"><span id="footer-name"></span> · hecho con cariño y un poco de magia</p>
+    <a class="footer__admin" href="admin/" aria-label="Modo edición" title="Modo edición">✦</a>
+  </footer>
+
+  <noscript><p class="noscript">Esta web necesita JavaScript para mostrar su contenido.</p></noscript>
+</body>
+</html>
