@@ -66,6 +66,15 @@
       "dateRead": "2026-07-17"
     },
     {
+      "title": "She Gets the Girl",
+      "author": "Rachael Lippincott",
+      "isbn": "9781534493797",
+      "rating": 5,
+      "goodreadsId": "58437812",
+      "url": "https://www.goodreads.com/book/show/58437812",
+      "dateRead": "2026-04-23"
+    },
+    {
       "title": "Trenza del mar esmeralda",
       "author": "Brandon Sanderson",
       "isbn": "9788418037818",
@@ -174,13 +183,85 @@
       "dateRead": "2025-02-12"
     },
     {
-      "title": "She Gets the Girl",
-      "author": "Rachael Lippincott",
-      "isbn": "9781534493797",
+      "title": "Twisted Games (Twisted, #2)",
+      "author": "Ana Huang",
+      "isbn": "9781728274874",
+      "rating": 4,
+      "goodreadsId": "62056013",
+      "url": "https://www.goodreads.com/book/show/62056013",
+      "dateRead": "2025-01-15"
+    },
+    {
+      "title": "Torn (Wicked Trilogy, #2)",
+      "author": "Jennifer L. Armentrout",
+      "isbn": "9780986447983",
+      "rating": 4,
+      "goodreadsId": "31038172",
+      "url": "https://www.goodreads.com/book/show/31038172",
+      "dateRead": "2024-12-23"
+    },
+    {
+      "title": "Twisted Love (Twisted, #1)",
+      "author": "Ana Huang",
+      "isbn": "9781728274867",
+      "rating": 2,
+      "goodreadsId": "62057697",
+      "url": "https://www.goodreads.com/book/show/62057697",
+      "dateRead": "2024-11-23"
+    },
+    {
+      "title": "Not in Love (Not in Love, #1)",
+      "author": "Ali Hazelwood",
+      "isbn": "9781408728918",
+      "rating": 3,
+      "goodreadsId": "198716261",
+      "url": "https://www.goodreads.com/book/show/198716261",
+      "dateRead": "2024-10-20"
+    },
+    {
+      "title": "Wicked (A Wicked Trilogy, #1)",
+      "author": "Jennifer L. Armentrout",
+      "isbn": "",
+      "rating": 4,
+      "goodreadsId": "22895264",
+      "url": "https://www.goodreads.com/book/show/22895264",
+      "dateRead": "2024-10-02"
+    },
+    {
+      "title": "Una influencer muerta en París",
+      "author": "Blue Jeans",
+      "isbn": "9788408286219",
+      "rating": 3,
+      "goodreadsId": "206708160",
+      "url": "https://www.goodreads.com/book/show/206708160",
+      "dateRead": "2024-07-16"
+    },
+    {
+      "title": "Fabricante de lágrimas",
+      "author": "Erin Doom",
+      "isbn": "9788419241528",
+      "rating": 2,
+      "goodreadsId": "63245494",
+      "url": "https://www.goodreads.com/book/show/63245494",
+      "dateRead": "2024-05-21"
+    },
+    {
+      "title": "La hipótesis del amor",
+      "author": "Ali Hazelwood",
+      "isbn": "9788418945502",
       "rating": 5,
-      "goodreadsId": "58437812",
-      "url": "https://www.goodreads.com/book/show/58437812",
-      "dateRead": null
+      "goodreadsId": "199509951",
+      "url": "https://www.goodreads.com/book/show/199509951",
+      "dateRead": "2024-03-10"
+    },
+    {
+      "title": "La última melodía de Chopin",
+      "author": "Blue Jeans",
+      "isbn": "9788408273578",
+      "rating": 3,
+      "goodreadsId": "123721227",
+      "url": "https://www.goodreads.com/book/show/123721227",
+      "dateRead": "2024-02-06"
     },
     {
       "title": "Merci, monsieur Dior",
@@ -192,66 +273,12 @@
       "dateRead": null
     },
     {
-      "title": "Twisted Games (Twisted, #2)",
-      "author": "Ana Huang",
-      "isbn": "9781728274874",
-      "rating": 4,
-      "goodreadsId": "62056013",
-      "url": "https://www.goodreads.com/book/show/62056013",
-      "dateRead": null
-    },
-    {
-      "title": "Twisted Love (Twisted, #1)",
-      "author": "Ana Huang",
-      "isbn": "9781728274867",
-      "rating": 2,
-      "goodreadsId": "62057697",
-      "url": "https://www.goodreads.com/book/show/62057697",
-      "dateRead": null
-    },
-    {
-      "title": "Not in Love (Not in Love, #1)",
-      "author": "Ali Hazelwood",
-      "isbn": "9781408728918",
-      "rating": 3,
-      "goodreadsId": "198716261",
-      "url": "https://www.goodreads.com/book/show/198716261",
-      "dateRead": null
-    },
-    {
-      "title": "La hipótesis del amor",
-      "author": "Ali Hazelwood",
-      "isbn": "9788418945502",
-      "rating": 5,
-      "goodreadsId": "199509951",
-      "url": "https://www.goodreads.com/book/show/199509951",
-      "dateRead": null
-    },
-    {
       "title": "Los mejores peores días de Bruno Ucelay",
       "author": "Alex Maruny",
       "isbn": "9788418128080",
       "rating": 4,
       "goodreadsId": "53250279",
       "url": "https://www.goodreads.com/book/show/53250279",
-      "dateRead": null
-    },
-    {
-      "title": "Torn (Wicked Trilogy, #2)",
-      "author": "Jennifer L. Armentrout",
-      "isbn": "9780986447983",
-      "rating": 4,
-      "goodreadsId": "31038172",
-      "url": "https://www.goodreads.com/book/show/31038172",
-      "dateRead": null
-    },
-    {
-      "title": "Wicked (A Wicked Trilogy, #1)",
-      "author": "Jennifer L. Armentrout",
-      "isbn": "",
-      "rating": 4,
-      "goodreadsId": "22895264",
-      "url": "https://www.goodreads.com/book/show/22895264",
       "dateRead": null
     },
     {
@@ -288,33 +315,6 @@
       "rating": 2,
       "goodreadsId": "33857549",
       "url": "https://www.goodreads.com/book/show/33857549",
-      "dateRead": null
-    },
-    {
-      "title": "Fabricante de lágrimas",
-      "author": "Erin Doom",
-      "isbn": "9788419241528",
-      "rating": 2,
-      "goodreadsId": "63245494",
-      "url": "https://www.goodreads.com/book/show/63245494",
-      "dateRead": null
-    },
-    {
-      "title": "Una influencer muerta en París",
-      "author": "Blue Jeans",
-      "isbn": "9788408286219",
-      "rating": 3,
-      "goodreadsId": "206708160",
-      "url": "https://www.goodreads.com/book/show/206708160",
-      "dateRead": null
-    },
-    {
-      "title": "La última melodía de Chopin",
-      "author": "Blue Jeans",
-      "isbn": "9788408273578",
-      "rating": 3,
-      "goodreadsId": "123721227",
-      "url": "https://www.goodreads.com/book/show/123721227",
       "dateRead": null
     },
     {
