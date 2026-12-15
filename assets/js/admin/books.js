@@ -56,16 +56,27 @@ export function importGoodreadsCSV(text, books) {
     const existing = index.get(`gr:${data.goodreadsId}`) || index.get(bookKey(data));
     if (shelf === 'read') {
       const dateRead = grDate(r['Date Read']);
+      // Si estaba en "Leyendo ahora", ya lo has terminado: sale de esa lista
+      const wasReading = existing && books.currentlyReading.includes(existing);
+      if (wasReading) books.currentlyReading.splice(books.currentlyReading.indexOf(existing), 1);
+
       if (existing && books.read.includes(existing)) {
-        // conserva lo que hayas puesto a mano (portada, fecha), completa lo que falte
-        for (const [k, v] of Object.entries({ ...data, dateRead })) if (v && !existing[k]) existing[k] = v;
-        updated++;
+        // Goodreads manda en fecha y valoración; lo que pusiste a mano (portada, enlace…) se conserva
+        let changed = false;
+        if (dateRead && existing.dateRead !== dateRead) { existing.dateRead = dateRead; changed = true; }
+        if (data.rating && existing.rating !== data.rating) { existing.rating = data.rating; changed = true; }
+        for (const [k, v] of Object.entries(data)) if (v && !existing[k]) { existing[k] = v; changed = true; }
+        if (changed) updated++;
       } else {
-        books.read.push({ ...data, dateRead: dateRead || null });
+        const { progress, ...rest } = wasReading ? existing : {};
+        books.read.push({ ...rest, ...data, dateRead: dateRead || null });
+        index.set(`gr:${data.goodreadsId}`, books.read[books.read.length - 1]);
+        index.set(bookKey(data), books.read[books.read.length - 1]);
         addedRead++;
       }
-    } else {
-      if (!existing) { books.currentlyReading.push({ ...data, progress: null }); addedNow++; }
+    } else if (!existing) {
+      books.currentlyReading.push({ ...data, progress: null });
+      addedNow++;
     }
   }
   return { addedRead, addedNow, updated, total: rows.length };
