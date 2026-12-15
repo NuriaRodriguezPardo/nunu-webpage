@@ -2,6 +2,7 @@
 // Se ejecuta en GitHub Actions antes de publicar (y lo puedes lanzar en local con `node scripts/update-data.mjs`).
 //
 // 1) Spotify: obtiene título y portada de cada canción con el oEmbed oficial → data/generated/spotify.json
+// 3) Portadas: busca las que falten (Goodreads, Google Books, Open Library) y las guarda en books.json
 // 2) Goodreads (opcional, si la sección de lectura tiene autoSync y goodreadsUserId):
 //    lee el widget público de tus estanterías y añade a data/books.json los libros nuevos.
 //
@@ -138,13 +139,77 @@ async function syncGoodreads(config) {
   console.log(`✓ Goodreads: ${read.length} leídos y ${now.length} en curso en el widget · ${added} nuevos añadidos`);
 }
 
+/* ---------------- Portadas de libros ---------------- */
+// El CSV de Goodreads no trae portadas. Para cada libro sin portada se prueba, en orden:
+//   1) la portada de su ficha de Goodreads (la misma que ves allí)
+//   2) Google Books (por ISBN y, si no, por título + autor)
+//   3) Open Library (por título + autor)
+// Lo encontrado se guarda en data/books.json. Lo que no se encuentra se reintenta pasados 30 días.
+const MAX_COVERS_PER_RUN = 80;
+
+async function getText(url) {
+  const res = await fetch(url, { headers: { 'User-Agent': UA, 'Accept-Language': 'es,en;q=0.8' }, redirect: 'follow' });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  return res.text();
+}
+
+async function coverFromGoodreads(b) {
+  if (!b.goodreadsId) return '';
+  const html = await getText(`https://www.goodreads.com/book/show/${encodeURIComponent(b.goodreadsId)}`);
+  const og = html.match(/<meta[^>]+property=["']og:image["'][^>]+content=["']([^"']+)["']/i)?.[1]
+    || html.match(/<meta[^>]+content=["']([^"']+)["'][^>]+property=["']og:image["']/i)?.[1] || '';
+  return /nophoto|no-cover|\/assets\//i.test(og) ? '' : decode(og);
+}
+
+async function coverFromGoogle(b) {
+  const q = b.isbn ? `isbn:${b.isbn}` : `intitle:${b.title.replace(/\s*\(.*\)\s*$/, '')}${b.author ? ` inauthor:${b.author}` : ''}`;
+  const d = JSON.parse(await getText(`https://www.googleapis.com/books/v1/volumes?q=${encodeURIComponent(q)}&maxResults=1`));
+  const links = d.items?.[0]?.volumeInfo?.imageLinks || {};
+  const u = links.thumbnail || links.smallThumbnail || '';
+  return u.replace(/^http:/, 'https:').replace(/&edge=curl/, '');
+}
+
+async function coverFromOpenLibrary(b) {
+  const params = new URLSearchParams({ title: b.title.replace(/\s*\(.*\)\s*$/, ''), limit: '1', fields: 'cover_i' });
+  if (b.author) params.set('author', b.author);
+  const d = JSON.parse(await getText(`https://openlibrary.org/search.json?${params}`));
+  const id = d.docs?.[0]?.cover_i;
+  return id ? `https://covers.openlibrary.org/b/id/${id}-L.jpg` : '';
+}
+
+async function fillCovers() {
+  const books = await readJSON('data/books.json', null);
+  if (!books) return;
+  const today = new Date().toISOString().slice(0, 10);
+  const monthAgo = new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10);
+  const pending = [...(books.currentlyReading || []), ...(books.read || [])]
+    .filter((b) => b && b.title && !b.cover && !(b.coverChecked && b.coverChecked > monthAgo))
+    .slice(0, MAX_COVERS_PER_RUN);
+  if (!pending.length) { console.log('✓ Portadas: no falta ninguna'); return; }
+
+  let found = 0;
+  for (const b of pending) {
+    let cover = '';
+    for (const source of [coverFromGoodreads, coverFromGoogle, coverFromOpenLibrary]) {
+      try { cover = await source(b); } catch { cover = ''; }
+      if (cover) break;
+      await sleep(250);
+    }
+    if (cover) { b.cover = cover; delete b.coverChecked; found++; }
+    else b.coverChecked = today;
+    await sleep(400);
+  }
+  await writeJSON('data/books.json', books);
+  console.log(`✓ Portadas: ${found} encontradas de ${pending.length} revisadas`);
+}
+
 /* ---------------- Main ---------------- */
-export { widgetHtml, parseWidget, parseSpotify, syncGoodreads, updateSpotify };
+export { widgetHtml, parseWidget, parseSpotify, syncGoodreads, updateSpotify, fillCovers };
 
 if (import.meta.url === pathToFileURL(process.argv[1] || '').href) {
   const config = await readJSON('data/config.json', null);
   if (!config) { console.error('No se pudo leer data/config.json'); process.exit(1); }
-  for (const [name, job] of [['Spotify', updateSpotify], ['Goodreads', syncGoodreads]]) {
+  for (const [name, job] of [['Spotify', updateSpotify], ['Goodreads', syncGoodreads], ['Portadas', fillCovers]]) {
     try { await job(config); } catch (e) { console.warn(`⚠ ${name}: ${e.message}. Se mantiene lo que ya había.`); }
   }
 }
