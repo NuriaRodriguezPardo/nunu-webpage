@@ -87,6 +87,17 @@
       "subtitle": "Lo que suena en bucle",
       "categories": [
         {
+          "id": "funzo",
+          "title": "Funzo",
+          "artist": "Funzo",
+          "description": "",
+          "tracks": [
+            {
+              "url": "https://open.spotify.com/track/2B4Z3FP46gy7T4yrQ1zMb2"
+            }
+          ]
+        },
+        {
           "id": "sabrina",
           "title": "Sabrina Carpenter",
           "artist": "Sabrina Carpenter",
@@ -94,16 +105,9 @@
           "tracks": []
         },
         {
-          "id": "funzo",
-          "title": "Funzo",
-          "artist": "Funzo",
-          "description": "",
-          "tracks": []
-        },
-        {
           "id": "funzo-bbluod",
-          "title": "Funzo & BBLUOD",
-          "artist": "Funzo & BBLUOD",
+          "title": "Funzo & BBLoud",
+          "artist": "Funzo & BBLoud",
           "description": "",
           "tracks": []
         }
