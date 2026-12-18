@@ -129,8 +129,32 @@
           "id": "funzo-bbluod",
           "title": "Funzo & BBLoud",
           "artist": "Funzo & BBLoud",
-          "description": "",
-          "tracks": []
+          "description": "Un pequeño viaje a Saturno",
+          "tracks": [
+            {
+              "url": "https://open.spotify.com/track/2h9dTYIe6GxmuK0nQvfj6C",
+              "title": "SI TÚ SUPIERAS"
+            },
+            {
+              "url": "https://open.spotify.com/track/70yt1OAIhyKLK2rgtFFfEJ"
+            },
+            {
+              "url": "https://open.spotify.com/track/70yt1OAIhyKLK2rgtFFfEJ",
+              "title": "PALANTE"
+            },
+            {
+              "url": "https://open.spotify.com/track/6wYPpdsOiMHBPNQbB64bZV",
+              "title": "HURACÁN"
+            },
+            {
+              "url": "https://open.spotify.com/track/3yOmf3oK10XIVRc99bwSyO",
+              "title": "Batmóvil - Remix"
+            },
+            {
+              "url": "https://open.spotify.com/track/1YyUDToAcXiVYuTiXkoL1S",
+              "title": "PISA EL ACELERADOR"
+            }
+          ]
         }
       ]
     }
