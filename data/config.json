@@ -93,7 +93,28 @@
           "description": "",
           "tracks": [
             {
-              "url": "https://open.spotify.com/track/2B4Z3FP46gy7T4yrQ1zMb2"
+              "url": "https://open.spotify.com/track/2B4Z3FP46gy7T4yrQ1zMb2",
+              "title": "TANTO TONTO"
+            },
+            {
+              "url": "https://open.spotify.com/track/5TfotDYI75Ct0YbL2B9tGo",
+              "title": "DEJAVÚ"
+            },
+            {
+              "url": "https://open.spotify.com/track/7CJMdynQpufUbKonEcvxHz",
+              "title": "Pf qué duro"
+            },
+            {
+              "url": "https://open.spotify.com/track/7xpozuyMTsyVg6hZ8cBFxj",
+              "title": "CHICA DE FUEGO"
+            },
+            {
+              "url": "https://open.spotify.com/track/19ODH90kUOwz0JpTK8Gqdh",
+              "title": "En la otra vida"
+            },
+            {
+              "url": "https://open.spotify.com/track/2yKUIjlnlWpmB1pnLGM6e7",
+              "title": "BÉSAME!!"
             }
           ]
         },
