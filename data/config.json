@@ -1,8 +1,8 @@
 {
   "site": {
-    "title": "Tu Nombre · Rincón personal",
-    "description": "Lecturas, música y pequeñas cosas que me gustan.",
-    "url": "https://TU-USUARIO.github.io/",
+    "title": "Nunu · Rincón personal",
+    "description": "Libros, música y cositas.",
+    "url": "https://www.instagram.com/nuria.r.p/",
     "language": "es",
     "ogImage": "assets/img/og-image.png"
   },
@@ -54,13 +54,13 @@
           "platform": "linkedin",
           "label": "LinkedIn",
           "description": "Mi lado profesional",
-          "url": "https://www.linkedin.com/in/TU-USUARIO"
+          "url": "https://www.linkedin.com/in/n%C3%BAria-rodr%C3%ADguez-869806275/"
         },
         {
           "platform": "github",
           "label": "GitHub",
           "description": "Proyectos y código",
-          "url": "https://github.com/TU-USUARIO"
+          "url": "https://github.com/NuriaRodriguezPardo"
         }
       ]
     },
@@ -72,11 +72,10 @@
       "icon": "book",
       "title": "La biblioteca del dragón",
       "subtitle": "Lo que leo, lo que he leído y lo que me ha dejado huella",
-      "goodreadsUrl": "https://www.goodreads.com/user/show/TU-ID-DE-GOODREADS",
-      "goodreadsUserId": "",
+      "goodreadsUrl": "https://www.goodreads.com/user/show/187500765-nunu",
+      "goodreadsUserId": "187500765",
       "autoSync": false,
-      "ctaTitle": "Mi estantería en Goodreads",
-      "ctaText": "Algo se mueve detrás del cristal…"
+      "ctaTitle": "Mi estantería en Goodreads"
     },
     {
       "id": "musica",
