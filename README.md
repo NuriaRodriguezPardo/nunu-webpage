@@ -130,37 +130,8 @@ El panel guarda un **borrador** en tu navegador mientras editas. “Vista previa
 
 **En local:** desde la carpeta, `python3 -m http.server 8000` y abre `http://localhost:8000` (o `npx serve`). No funciona abriendo `index.html` con doble clic, porque los navegadores bloquean la lectura de los JSON.
 
-## 6. Ampliarla (para cuando quieras tocar código)
+## 6. Ampliarla 
 
 - **Tipo de sección nuevo:** crea `assets/js/sections/mitipo.js` con `export function render(section, ctx) { return '<section class="section" id="…">…</section>'; }` (y `mount()` si necesita interacción), regístralo en `sections/index.js` y añade su editor en `assets/js/admin/editors.js`.
 - **Red social sin icono:** usa la plataforma “Web / otro enlace” o añade el icono en `assets/js/brands.js` (los trazados vienen de [Simple Icons](https://simpleicons.org), licencia CC0).
 - **Imagen al compartir:** sustituye `assets/img/og-image.png` (1200×630) o sube otra desde Apariencia.
-
-## 7. Pruebas realizadas
-
-Probado en Chromium (escritorio 1280 px, tablet 820 px, móvil 390 y 360 px):
-
-- ✅ Carga sin errores de JavaScript en consola. En el entorno de pruebas solo fallaban las peticiones externas bloqueadas por el entorno (Google Fonts, Spotify, Open Library).
-- ✅ Navegación: enlace activo según la sección visible, scroll suave y pestañas de años y artistas con ratón y con flechas del teclado.
-- ✅ Panel: añadir dos canciones pegando enlaces (`/intl-es/…?si=…` y `spotify:track:…`), crear una sección, ocultar otra, reordenar, cambiar un color e importar un CSV de Goodreads con comas y comillas (ignora los “to-read”).
-- ✅ La vista previa del borrador refleja todos esos cambios.
-- ✅ Publicar hace un commit por archivo con el `sha` correcto (probado contra una API de GitHub simulada).
-- ✅ Al pulsar una canción se abre el reproductor oficial (con el embed normal como respaldo si la iFrame API no carga).
-- ✅ Todos los enlaces externos se abren en una pestaña nueva con `rel="noopener noreferrer"`.
-- ✅ Sin scroll horizontal en ningún tamaño. Con “reducir movimiento” todo se ve sin animaciones.
-- ✅ Scripts: el análisis del widget de Goodreads, la sincronización (sin duplicados) y los metadatos de Spotify, probados con respuestas simuladas. `build.mjs` genera los metadatos Open Graph, `sitemap.xml` y `robots.txt`.
-
-**Pendiente de comprobar en tu GitHub real** (no se puede hacer desde fuera de tu cuenta):
-
-- que la Action termina en verde y la web abre en `https://TU-USUARIO.github.io/`;
-- que una canción suena;
-- que “Publicar” desde el panel crea el commit;
-- la previsualización del enlace (pégalo en WhatsApp o en el [Sharing Debugger de Facebook](https://developers.facebook.com/tools/debug/)).
-
-## 8. Seguridad y privacidad
-
-- No hay contraseñas, tokens ni claves en el código. El token de GitHub solo se guarda en tu navegador (y en `localStorage` únicamente si marcas “recordar”).
-- Los enlaces que se escriben en el panel se filtran: solo se aceptan `https://`, `mailto:` y rutas relativas (nada de `javascript:`).
-- Los textos se escapan antes de mostrarse.
-- `/admin` está marcado como `noindex` y excluido en `robots.txt`.
-- Si pierdes el dispositivo o sospechas del token: GitHub → Settings → Developer settings → *Fine-grained tokens* → **Revoke**.
