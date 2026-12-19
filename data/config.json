@@ -61,7 +61,7 @@
       "nav": "Música",
       "icon": "music",
       "title": "Banda sonora",
-      "subtitle": "Lo que suena en bucle",
+      "subtitle": "",
       "categories": [
         {
           "id": "funzo",
