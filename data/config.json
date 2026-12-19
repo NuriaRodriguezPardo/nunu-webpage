@@ -210,6 +210,12 @@
           "label": "",
           "description": "",
           "url": "https://open.spotify.com/user/x4g65p921vu4933itz5tm0k47?si=1bb2886c8e6f498d"
+        },
+        {
+          "platform": "goodreads",
+          "label": "",
+          "description": "",
+          "url": "https://www.goodreads.com/user/show/187500765-nunu"
         }
       ]
     }
