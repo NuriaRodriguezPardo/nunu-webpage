@@ -204,6 +204,12 @@
           "label": "GitHub",
           "description": "Proyectos y código",
           "url": "https://github.com/NuriaRodriguezPardo"
+        },
+        {
+          "platform": "spotify",
+          "label": "",
+          "description": "",
+          "url": "https://open.spotify.com/user/x4g65p921vu4933itz5tm0k47?si=1bb2886c8e6f498d"
         }
       ]
     }
