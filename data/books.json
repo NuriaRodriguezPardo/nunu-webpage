@@ -1,17 +1,26 @@
 {
   "currentlyReading": [
     {
-      "title": "A Court of Wings and Ruin (A Court of Thorns and Roses, #3)",
+      "title": "A Court of Frost and Starlight (A Court of Thorns and Roses, #4)",
       "author": "Sarah J. Maas",
-      "isbn": "9781635575606",
+      "isbn": "9781635575620",
       "rating": 0,
-      "goodreadsId": "50659472",
-      "url": "https://www.goodreads.com/book/show/50659472",
-      "progress": null,
-      "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1585623092i/50659472.jpg"
+      "goodreadsId": "50659471",
+      "url": "https://www.goodreads.com/book/show/50659471",
+      "progress": null
     }
   ],
   "read": [
+    {
+      "title": "A Court of Wings and Ruin (A Court of Thorns and Roses, #3)",
+      "author": "Sarah J. Maas",
+      "isbn": "9781635575606",
+      "rating": 5,
+      "goodreadsId": "50659472",
+      "url": "https://www.goodreads.com/book/show/50659472",
+      "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1585623092i/50659472.jpg",
+      "dateRead": "2026-12-28"
+    },
     {
       "title": "A Court of Mist and Fury (A Court of Thorns and Roses, #2)",
       "author": "Sarah J. Maas",
@@ -196,7 +205,7 @@
       "title": "Brave (Wicked Trilogy, #3)",
       "author": "Jennifer L. Armentrout",
       "isbn": "",
-      "rating": 3,
+      "rating": 5,
       "goodreadsId": "23149316",
       "url": "https://www.goodreads.com/book/show/23149316",
       "dateRead": "2025-03-14",
